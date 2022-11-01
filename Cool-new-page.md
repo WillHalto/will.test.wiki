@@ -2,3 +2,5 @@
  
 
 Some new content
+
+[[Home]]
