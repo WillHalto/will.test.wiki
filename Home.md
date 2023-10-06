@@ -1,1 +1,1 @@
-Welcome to the will.test wiki!
+Welcome to the will.test wiki
